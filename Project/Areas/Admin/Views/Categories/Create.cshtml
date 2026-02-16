@@ -1,0 +1,10 @@
+﻿@model Category
+
+<form asp-controller="categories" asp-action="Store" method="post">
+	<div class="mb-3">
+		<label for="exampleInputEmail1" class="form-lable">Category Name</label>
+		<input asp-for="name" class="form-control" id="exampleInputEmail1" aria-describedby="emailHekp">
+	</div>
+
+	<button class="btn btn-success">Save</button>
+</form>
